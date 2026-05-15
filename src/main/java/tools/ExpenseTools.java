@@ -1,7 +1,6 @@
 package tools;
 
-import dao.ExpenseDAO;
-import database.Database;
+import database.ExpenseDAO;
 import models.Expense;
 
 import java.util.List;
