@@ -75,7 +75,7 @@ public class Chatbot {
 
             // Metodo correto para ollama4j 1.0.79
             OllamaChatResult result = api.chat(MODEL, historico);
-            String respostaIA = result.getResponseModel().getMessage().getContent().trim();
+            String respostaIA = result.getResponse().trim();
 
             historico.add(new OllamaChatMessage(OllamaChatMessageRole.ASSISTANT, respostaIA));
 
